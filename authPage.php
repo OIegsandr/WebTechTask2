@@ -14,6 +14,23 @@
     ?><br>
 
     <div class="centreFlex">
+        <form method="post" action="reg.php" class="wholeBorderStyle textColorWhite centreFlex">
+            <div class="flexSetCentre">
+                <h2>Create account</h2>
+                <label for="regLogin">Login</label>
+                <input id="regLogin" type="text" name="login" class="inputFieldStyle">
+
+                <label for="regPassword">Password</label>
+                <input id="regPassword" type="password" name="pas" class="inputFieldStyle"><br>
+
+                <input type="submit" value="Create account" style="height: 30px; width: 140px;" class="inputFieldStyle"><br>
+                <a href="login.php" class="textColorWhite resetURLStyle">Already have one?</a>
+            </div>
+        </form>
+    </div>
+        
+
+    <div class="centreFlex">
         <form class="wholeBorderStyle textColorWhite centreFlex" id="userForm" onsubmit="checkData(event)">
             <div class="flexSetCentre">
                 <div class="linedFlex"><br><br>
